@@ -19,22 +19,21 @@
     </properties>
 
     <distributionManagement>
-
         <snapshotRepository>
-            <id>nexus-snapshots</id>
-            <url>http://tech.kode-datacenter.net:8081/repository/maven-snapshots/</url>
+            <id>maven-snapshots</id>
+            <url>http://195.231.76.108:8081/repository/maven-snapshots/</url>
         </snapshotRepository>
         <repository>
-            <id>nexus-releases</id>
-            <url>http://tech.kode-datacenter.net:8081/repository/maven-releases/</url>
+            <id>maven-releases</id>
+            <url>http://195.231.76.108:8081/repository/maven-releases/</url>
         </repository>
 
     </distributionManagement>
 
     <repositories>
         <repository>
-            <id>maven-group</id>
-            <url>http://tech.kode-datacenter.net:8081/repository/maven-group/</url>
+            <id>maven-public</id>
+            <url>http://195.231.76.108:8081/repository/maven-public/</url>
         </repository>
     </repositories>
 
@@ -44,7 +43,7 @@
         <dependency>
             <groupId>InSilico</groupId>
             <artifactId>PadelFullLib</artifactId>
-            <version>1.0.0</version>
+            <version>1.1</version>
         </dependency>
 
         <dependency>
@@ -75,7 +74,7 @@
         <dependency>
             <groupId>InSilico</groupId>
             <artifactId>Core</artifactId>
-            <version>1.3.5</version>
+            <version>1.3.18</version>
         </dependency>
 
 
@@ -105,7 +104,7 @@
                         <path>
                             <groupId>org.projectlombok</groupId>
                             <artifactId>lombok</artifactId>
-                            <version>1.18.12</version>
+                            <version>1.18.22</version>
                         </path>
                     </annotationProcessorPaths>
 
